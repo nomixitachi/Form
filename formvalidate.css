@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#myform{
+    border: 1px solid black;
+    padding: 30px;
+    width: 30%;
+    text-align: center;
+    margin-top: 250px;
+    margin-left: 450px;
+}
+label{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+input{
+    width:60%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 30px;
+    border-radius: 25%;
+}
+#nameerror{
+    color: red;
+}
+#emailerror{
+    color: red;
+}
